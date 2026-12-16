@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreeBytes — 100% Free GATE Corner, Aptitude & Engineering Labs</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand" data-link="/">
+        <span class="brand-badge">FB</span>
+        <span class="brand-text">
+          <strong>FreeBytes</strong>
+          <small>100% Free Forever &bull; No Fees &bull; No Paywall</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="/" data-link="/" class="nav-link">Home</a>
+        <a href="/gate-corner" data-link="/gate-corner" class="nav-link">GATE Corner</a>
+        <a href="/gate-corner/aptitude?s=verbal-ability" data-link="/gate-corner/aptitude?s=verbal-ability" class="nav-link">Aptitude</a>
+        <a href="/gate-corner/mock-test" data-link="/gate-corner/mock-test" class="nav-link">CBT Mock Test</a>
+        <a href="/gate-corner/pyqs" data-link="/gate-corner/pyqs" class="nav-link">PYQ Archive</a>
+        <a href="/labs/kmap" data-link="/labs/kmap" class="nav-link">K-Map Lab</a>
+        <a href="/labs/verilog" data-link="/labs/verilog" class="nav-link">Verilog Arena</a>
+        <a href="/tools" data-link="/tools" class="nav-link">Tools</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="free-pill">FREE FOR ALL</span>
+        <button id="themeToggle" class="icon-btn" title="Toggle Light/Dark Theme" aria-label="Toggle theme">
+          &#9788;
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app-container"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>FreeBytes Open Engineering Hub</strong> &mdash; Free GATE CSE Preparation, Aptitude Practice, Digital Logic &amp; Verilog Labs.
+      </div>
+      <div class="footer-links">
+        <a href="/gate-corner/aptitude?s=verbal-ability" data-link="/gate-corner/aptitude?s=verbal-ability">Verbal Ability</a>
+        <a href="/gate-corner/mock-test" data-link="/gate-corner/mock-test">GATE CBT Simulator</a>
+        <a href="/labs/kmap" data-link="/labs/kmap">K-Map Minimizer</a>
+        <a href="/tools" data-link="/tools">Calculators</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating GATE Scientific Calculator Modal (Available in CBT & Aptitude/PYQ views) -->
+  <div id="calcModal" class="calc-modal hidden" role="dialog" aria-label="GATE Virtual Scientific Calculator">
+    <div class="calc-header" id="calcDragHandle">
+      <span>GATE Scientific Calculator</span>
+      <button id="closeCalcBtn" class="calc-close" aria-label="Close calculator">&times;</button>
+    </div>
+    <div class="calc-body">
+      <input type="text" id="calcDisplay" class="calc-display" value="0" readonly />
+      <div class="calc-expr" id="calcExpr">&nbsp;</div>
+      <div class="calc-grid" id="calcButtons"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
